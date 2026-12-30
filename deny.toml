@@ -7,6 +7,7 @@ multiple-versions = "warn"
 wildcards = "deny"
 
 [advisories]
+unmaintained = "all"
 db-path = "~/.cargo/advisory-db"
 db-urls = ["https://github.com/rustsec/advisory-db"]
 ignore = []
